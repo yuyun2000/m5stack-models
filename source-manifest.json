@@ -64030,6 +64030,122 @@
         "sha256": "dece3ae8e06c446813a310793111a7bc2b8dad0083a6749ae6626b5270842124",
         "export": "checkAtomUController"
       }
+    },
+    {
+      "id": "chain-captain",
+      "sku": "C160",
+      "officialDocs": "https://docs.m5stack.com/en/chain/Chain_Captain",
+      "referenceImages": [
+        {
+          "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1295/C160_Chain_Captain_main-pictures_01.jpg",
+          "redistributed": false
+        }
+      ],
+      "research": "docs/research/chain-captain/modeling.md",
+      "license": {
+        "code": "Repository MIT",
+        "geometry": "M5_Hardware MIT with original assembly additions"
+      },
+      "cad": {
+        "url": "https://github.com/m5stack/M5_Hardware/blob/98f478a296bf1cd28f1adf86e13a711c9ebe02fa/Products/C160_Chain_Captain/Structures/Chain_Captain.stl",
+        "revision": "98f478a296bf1cd28f1adf86e13a711c9ebe02fa",
+        "blob": "f1a98e4a1938236434d11f90770f4ba9af4d3ac1",
+        "sha256": "9ea243ee7f03b4a22c572559d9890832152c66ef1b6fa00d5129b77190dbbbb2",
+        "license": "MIT",
+        "notice": "licenses/M5_Hardware-MIT.txt",
+        "rawRedistributed": false,
+        "faceAccounting": "Imported 8,356 rear, 6,044 front and 4 × 500 key faces. Excluded 16,400 detached preview faces."
+      }
+    },
+    {
+      "id": "chain-encoder",
+      "sku": "U207",
+      "officialDocs": "https://docs.m5stack.com/en/chain/Chain_Encoder",
+      "referenceImages": [
+        {
+          "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1200/U207_Chain-Encoder-main-pictuers_01.webp",
+          "redistributed": false
+        }
+      ],
+      "research": "docs/research/chain-encoder/modeling.md",
+      "license": {
+        "code": "Repository MIT",
+        "geometry": "Original reconstruction"
+      }
+    },
+    {
+      "id": "chain-joystick",
+      "sku": "U205",
+      "officialDocs": "https://docs.m5stack.com/en/chain/Chain_Joystick",
+      "referenceImages": [
+        {
+          "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1191/U205-Chain-joystick-main-pictures-01.webp",
+          "redistributed": false
+        }
+      ],
+      "research": "docs/research/chain-joystick/modeling.md",
+      "license": {
+        "code": "Repository MIT",
+        "geometry": "M5_Hardware MIT with original assembly additions"
+      },
+      "cad": {
+        "url": "https://github.com/m5stack/M5_Hardware/blob/98f478a296bf1cd28f1adf86e13a711c9ebe02fa/Products/U205_Chain_Joystick/Structures/Chain_Joystick.stl",
+        "revision": "98f478a296bf1cd28f1adf86e13a711c9ebe02fa",
+        "blob": "61d5cca67b651ca296f27d70044ca7dd5aa0379a",
+        "sha256": "0bf3c12366a93995cb646d832ac2b5a65d0fa8509a9d542b594d714eb1169cf0",
+        "license": "MIT",
+        "notice": "licenses/M5_Hardware-MIT.txt",
+        "rawRedistributed": false,
+        "faceAccounting": "Imported 3,008 rear and 716 front faces. Excluded 3,724 coincident assembled-preview faces."
+      }
+    },
+    {
+      "id": "chain-key",
+      "sku": "U206",
+      "officialDocs": "https://docs.m5stack.com/en/chain/Chain_Key",
+      "referenceImages": [
+        {
+          "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1192/U206-Chain-key-main-pictures-01.webp",
+          "redistributed": false
+        }
+      ],
+      "research": "docs/research/chain-key/modeling.md",
+      "license": {
+        "code": "Repository MIT",
+        "geometry": "Original reconstruction"
+      }
+    },
+    {
+      "id": "chain-angle",
+      "sku": "U208",
+      "officialDocs": "https://docs.m5stack.com/en/chain/Chain_Angle",
+      "referenceImages": [
+        {
+          "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1197/U208-Chain-Angle-main-pictures_01.webp",
+          "redistributed": false
+        }
+      ],
+      "research": "docs/research/chain-angle/modeling.md",
+      "license": {
+        "code": "Repository MIT",
+        "geometry": "Original reconstruction"
+      }
+    },
+    {
+      "id": "chain-tof",
+      "sku": "U209",
+      "officialDocs": "https://docs.m5stack.com/en/chain/Chain_ToF",
+      "referenceImages": [
+        {
+          "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1199/U209_main_pictures_01.webp",
+          "redistributed": false
+        }
+      ],
+      "research": "docs/research/chain-tof/modeling.md",
+      "license": {
+        "code": "Repository MIT",
+        "geometry": "Original reconstruction"
+      }
     }
   ],
   "motionStructures": {

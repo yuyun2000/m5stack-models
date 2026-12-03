@@ -309,3 +309,10 @@ host.port('grove').attach(unit); // 真实Grove视觉装配与下游路径
 
 <!-- series-atomu -->
 - [AtomU / K117](research/atomu/usage.md)：自身机械图/裸板多视图原创完整壳，53×20×10.3总长与13mm USB-A公头、真实U舌主键/Reset、单外驱RGB、6p厚壁井、拾音/IR真口、完整官图参考重绘PNG。入口`src/devices/atomu/index.js`，专项`node scripts/check-atomu-controller.mjs`；`modeled`，visual空。
+
+## Chain series
+
+[Series inventory and model contracts](research/chain-series.md) cover the
+Captain controller and the Encoder, Joystick, Key, Angle and ToF nodes.
+Run the catalog and the Chain-specific geometry and interaction check with
+`npm run catalog` and `node scripts/check-chain-models.mjs`.

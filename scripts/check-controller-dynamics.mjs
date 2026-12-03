@@ -1,3 +1,4 @@
+import { checkChainCaptain } from './check-chain-models.mjs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
@@ -64,6 +65,7 @@ const nativeCases=[
  ['atoms3-lite','complete',{},checkAtomS3LiteController],
 ];
 const newCases=[
+ ['chain-captain','default',{},checkChainCaptain],
  ['corematrix','default',{},checkCoreMatrixController],
  ['atomu','complete',{},checkAtomUController],
  ['stickt2','complete',{},checkStickT2Controller],

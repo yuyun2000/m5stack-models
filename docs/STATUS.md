@@ -2,9 +2,9 @@
 
 由 npm run catalog 生成；catalog/products.json 为权威状态。
 
-范围：精细外观建模，行为由下游模拟器负责。主机 42 款，Unit 184 款。
+范围：精细外观建模，行为由下游模拟器负责。主机 43 款，Unit 189 款。
 
-状态计数：{"modeled":226}。modeled 表示已有实现，不表示已完成视觉验收。
+状态计数：{"modeled":232}。modeled 表示已有实现，不表示已完成视觉验收。
 
 | 类别 | 产品 | 阶段 | 名义尺寸 X × Y × Z / mm | 下一步 |
 | --- | --- | --- | --- | --- |
@@ -234,3 +234,9 @@
 | 主机 | AtomS3U | modeled | 20 × 53 × 10.3 | 已完成目录接入、专项/共享检查及网页加载；继续逐面视觉验收和推导尺寸核实，保持modeled。 |
 | 主机 | M5StickT2 | modeled | 24 × 48 × 24 | 已完成目录接入、专项/共享检查及网页加载；继续逐面视觉验收和推导尺寸核实，保持modeled。 |
 | 主机 | AtomU | modeled | 20 × 53 × 10.3 | 已完成目录接入、专项/共享检查及网页加载；继续逐面视觉验收和推导尺寸核实，保持modeled。 |
+| 主机 | Chain Captain | modeled | 56 × 40 × 17 | undefined |
+| Unit | Chain Encoder | modeled | 23.9 × 23.9 × 29.8 | undefined |
+| Unit | Chain Joystick | modeled | 23.9 × 23.9 × 30.4 | undefined |
+| Unit | Chain Key | modeled | 23.9 × 23.9 × 34.4 | undefined |
+| Unit | Chain Angle | modeled | 23.9 × 23.9 × 28.2 | undefined |
+| Unit | Chain ToF | modeled | 23.9 × 23.9 × 16 | undefined |
