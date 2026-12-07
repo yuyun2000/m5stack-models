@@ -2,9 +2,9 @@
 
 由 npm run catalog 生成；catalog/products.json 为权威状态。
 
-范围：精细外观建模，行为由下游模拟器负责。主机 43 款，Unit 189 款。
+范围：精细外观建模，行为由下游模拟器负责。主机 44 款，Unit 189 款。
 
-状态计数：{"modeled":232}。modeled 表示已有实现，不表示已完成视觉验收。
+状态计数：{"modeled":233}。modeled 表示已有实现，不表示已完成视觉验收。
 
 | 类别 | 产品 | 阶段 | 名义尺寸 X × Y × Z / mm | 下一步 |
 | --- | --- | --- | --- | --- |
@@ -240,3 +240,4 @@
 | Unit | Chain Key | modeled | 23.9 × 23.9 × 34.4 | undefined |
 | Unit | Chain Angle | modeled | 23.9 × 23.9 × 28.2 | undefined |
 | Unit | Chain ToF | modeled | 23.9 × 23.9 × 16 | undefined |
+| 主机 | Core P4X | modeled | 54 × 54 × 23.5 | Verify fit and appearance against a production unit. |

@@ -66,6 +66,7 @@ const nativeCases=[
 ];
 const newCases=[
  ['chain-captain','default',{},checkChainCaptain],
+ ['corep4x','default',{},checkCoreP4X],
  ['corematrix','default',{},checkCoreMatrixController],
  ['atomu','complete',{},checkAtomUController],
  ['stickt2','complete',{},checkStickT2Controller],
@@ -173,6 +174,17 @@ function checkRigidCancellation(model,buttons,{visibleMesh=null}={}){
   }
  }finally{off();}
  return {status:'pass',controls:buttons.length,capMeshes,fixedMeshChecks,visibleSurfaceRays,partialFullActualGeometry:true,allFixedPhysicalAttributesIndexWorld:true,pointerCancelWhileOtherSourceHolds:true,cancelledFinalReleaseNoClick:true,exactRestOrStableDetent:true};
+}
+
+async function checkCoreP4X() {
+ const model = await loadModel('corep4x');
+ try {
+  const actuator = checkDeviceActuators(model, {id:'corep4x', expected:1});
+  const cancellation = checkRigidCancellation(model, model.list('button'));
+  return {status:'pass', actuator, cancellation};
+ } finally {
+  model.dispose();
+ }
 }
 
 /** No catalog generation, artifact writes, browser/GPU or hardware execution. */
