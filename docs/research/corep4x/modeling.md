@@ -32,7 +32,14 @@ recessed 5.4 mm from the rear lip. Its outline and component placement
 follow gallery 05, 06 and 08. The four M3 inserts use the drawing's spacing
 and retain modeled bores. The dark PCB, Stamp-P4X module, M5-Bus, shields,
 sockets and major component packages provide physical surfaces behind the
-opening. Gallery 09–12 guided the side label redraws and connector depth
+opening. The two Stamp-P4X sockets follow the rear-facing positions and
+orientations in gallery 08, scaled using the four mount centers. The larger
+Wi-Fi SDIO socket lies vertically next to the top USB-C shield. The MIPI CSI
+socket lies horizontally below the ESP32-P4 package. Their approximate
+housing footprints are 2.5 × 6.5 mm and 5.7 × 2.5 mm, respectively. The
+recesses, contact rows and end brackets are visual reconstructions from the
+photo and the connector identification in the [C157 specifications](https://docs.m5stack.com/en/core/CoreP4X#specifications).
+Gallery 09–12 guided the side label redraws and connector depth
 approximations. The PNGs are original partial redraws of legible markings and
 can be disabled with `artwork: false`. The model omits minor passives,
 exact traces and pin geometry, tiny print, certification icons, and the optional
