@@ -181,7 +181,25 @@ async function checkCoreP4X() {
  try {
   const actuator = checkDeviceActuators(model, {id:'corep4x', expected:1});
   const cancellation = checkRigidCancellation(model, model.list('button'));
-  return {status:'pass', actuator, cancellation};
+  model.root.updateMatrixWorld(true);
+  const enclosure = new THREE.Box3();
+  const facetCounts = {};
+  for (const [name, part] of Object.entries(model.parts)) {
+   enclosure.union(part.geometry.boundingBox.clone().applyMatrix4(part.matrixWorld));
+   facetCounts[name] = part.geometry.index.count / 3;
+  }
+  assert.deepEqual(facetCounts, {
+   'corep4x-mid-frame': 5674, 'corep4x-rear-frame': 3392, 'corep4x-front-bezel': 1740,
+  });
+  const extent = enclosure.getSize(new THREE.Vector3()).toArray();
+  assert.ok(extent.every((size,axis) => Math.abs(size - [54,54,23.5][axis]) < 1e-4));
+  for (const [x,y] of [[0,0],[10,-10],[-11,9],[8,-23],[-6,23]]) {
+   const ray = new THREE.Raycaster(new THREE.Vector3(x,y,-20),new THREE.Vector3(0,0,1));
+   const hit = ray.intersectObject(model.body.getObjectByName('Core P4X rear PCB assembly'),true)
+    .find(({object}) => object.material.visible && object.material.opacity !== 0);
+   assert.ok(hit && hit.point.z <= -6.34, `Core P4X rear pocket closure at (${x}, ${y})`);
+  }
+  return {status:'pass', actuator, cancellation, enclosureMm:extent, facetCounts, rearClosureRays:5};
  } finally {
   model.dispose();
  }
